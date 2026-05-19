@@ -5,12 +5,12 @@ description: ""
 header-img: "img/head.jpg"
 ---
 
-Centre for Computational Biology (CBIO) <br>
-MINES Paris PSL <br>
-60 boulevard Saint-Michel <br>
-75006 Paris, France
+Laboratoire de biologie computationnelle, quantitative et synthétique (CQSB)<br>
+Sorbonne Université, Institut de Biologie Paris Seine<br> 
+7–9 Quai Saint Bernard<br> 
+75005 Paris, France
 
-Mail: gwenn.guichaoua@minesparis.psl.eu
+Mail: gwenn.guichaoua@sorbonne-universite.fr
 
-[Resume](https://www.dropbox.com/scl/fi/54jggkw8gykn9wn5sp0eq/cv-gwenn_2025.pdf?rlkey=6va21jb0kzeh1nykanci2gy5s&dl=0)
+[Resume](https://www.dropbox.com/scl/fi/c7ysd9fg0ux1k9xbmg70e/cv-gwenn_2026_fr.pdf?rlkey=oh6dif8o1n7m85ik4uqs9odxi&dl=0)
 
