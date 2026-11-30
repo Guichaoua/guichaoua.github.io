@@ -11,6 +11,16 @@ p {
 p a {
   text-decoration: underline;
 }
+.publication-list {
+  text-align: left;
+}
+.publication-list h2 {
+  font-size: 22px;
+  margin: 28px 0 12px;
+}
+.publication-list p {
+  margin: 0 0 20px;
+}
 h1,
 h2,
 h3,
