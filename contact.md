@@ -12,5 +12,5 @@ Sorbonne Université, Institut de Biologie Paris Seine<br>
 
 Mail: gwenn.guichaoua@sorbonne-universite.fr
 
-[Resume](https://www.dropbox.com/scl/fi/c7ysd9fg0ux1k9xbmg70e/cv-gwenn_2026_fr.pdf?rlkey=oh6dif8o1n7m85ik4uqs9odxi&dl=0)
+[CV (PDF, French)]({{ site.baseurl }}/cv-gwenn.pdf)
 
