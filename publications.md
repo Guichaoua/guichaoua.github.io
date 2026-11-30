@@ -19,7 +19,7 @@ header-img: "img/head.jpg"
 **Transcriptomic profile of MTUS1-low TNBC reveals candidate therapeutic strategies**<br>
 **G. Guichaoua**, O. Collier, S. Rodrigues-Ferreira, C. Nahmias, V. Stoven<br>
 *bioRxiv*<br>
-[Preprint](https://www.biorxiv.org/content/10.64898/2026.05.22.727134v1.abstract) · [Code](https://github.com/Guichaoua/TNBC_MTUS1) · [Derived data](https://github.com/Guichaoua/TNBC_MTUS1/tree/main/data/derived)
+[Preprint](https://www.biorxiv.org/content/10.64898/2026.05.22.727134v1.abstract) · [Code](https://github.com/Guichaoua/TNBC_MTUS1)
 
 ## 2025
 

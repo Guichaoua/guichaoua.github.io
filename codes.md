@@ -15,5 +15,3 @@ header-img: "img/head.jpg"
 [ThorAxe-Combo: Splicing benchmark dataset](https://figshare.com/s/40e9fcd4db13faffe419)
 
 [TNBC_MTUS1: Transcriptomic analysis of MTUS1-low triple-negative breast cancer](https://github.com/Guichaoua/TNBC_MTUS1)
-
-[MTUS1-low TNBC: Derived data](https://github.com/Guichaoua/TNBC_MTUS1/tree/main/data/derived)
